@@ -1,0 +1,11 @@
+# Herramientas descargadas para tareas puntuales (gh CLI portable, etc.)
+_gh_tool/
+
+# Config del preview interno de Claude Code
+.claude/
+
+# Basura habitual de SO/editor
+Thumbs.db
+.DS_Store
+__pycache__/
+*.pyc

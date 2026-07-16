@@ -1,0 +1,60 @@
+VISUALIZADOR DE COLECTIVOS — COMODORO RIVADAVIA
+================================================
+
+CÓMO USARLO
+-----------
+Abrí index.html con doble clic en cualquier navegador moderno.
+Se necesita conexión a internet para cargar el mapa base (ARGENMAP del IGN
+y la imagen satelital de Esri) y la librería Leaflet. Los datos de líneas
+y paradas están incluidos localmente.
+
+Nota: el botón "Mi ubicación" requiere que el archivo se sirva por http(s)
+(los navegadores bloquean la geolocalización en archivos abiertos con
+doble clic). Para probarlo localmente:
+    python -m http.server 8000 --directory docs
+y abrir http://localhost:8000
+
+También está publicado en GitHub Pages (se sirve esta misma carpeta docs/):
+    https://datospublicosmcr.github.io/<nombre-del-repo>/
+
+FUNCIONES
+---------
+- 21 líneas (41 recorridos ida/vuelta/circulares) con color propio.
+- Tocá una línea (en el panel o en el mapa) para enfocarla: se atenúa el
+  resto, se muestra el sentido de circulación animado (flechas de flujo y
+  punto viajero) y aparecen los botones para prender/apagar cada sentido.
+- El ojo de cada fila muestra u oculta la línea. "Todas" / "Ninguna"
+  controlan todo el conjunto.
+- Capa de paradas (979) con filtros por refugio, cartel y poste, y popup
+  con los datos de cada una.
+- "Mi ubicación": marca tu posición y lista las 5 paradas más cercanas.
+- Cambio de tema claro/oscuro (cambia también el mapa base ARGENMAP).
+- Vista "Mapa" (ARGENMAP) o "Satélite" (Esri).
+
+ESTRUCTURA
+----------
+index.html          página principal
+css/estilos.css     estilos y temas
+js/app.js           lógica del visualizador (Leaflet)
+data/lineas.js      recorridos generados desde los KMZ
+data/paradas.js     paradas generadas desde el KML 2023
+
+ACTUALIZAR LOS DATOS
+--------------------
+Los archivos de data/ se generan con el script que está en la carpeta
+padre del proyecto:
+    python build_data.py
+Lee kmz_lineas/*.kmz y paradas-transporte-publico-2023.kml y regenera
+data/lineas.js y data/paradas.js. Los colores por línea salen de
+palette.json (paleta validada para daltonismo en tema claro y oscuro).
+
+La línea 9A "Barrio Arenales" figura en numeros_lineas.xlsx pero no tiene
+KMZ de recorrido, por eso no aparece en el visualizador.
+
+FUENTES
+-------
+- Base cartográfica: ARGENMAP, Instituto Geográfico Nacional (IGN),
+  con datos de OpenStreetMap.
+- Imagen satelital: Esri World Imagery.
+- Recorridos: kmz_lineas/ (dibujados en Google Earth Pro).
+- Paradas: paradas-transporte-publico-2023.kml.
