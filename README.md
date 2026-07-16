@@ -1,4 +1,4 @@
-# Colectivos de Comodoro Rivadavia — Visualizador de líneas y paradas
+# Transporte Público 2026 — Comodoro Rivadavia · Visualizador de líneas y paradas
 
 Mapa interactivo con las 21 líneas de colectivo y las 979 paradas de
 transporte público de Comodoro Rivadavia, sobre cartografía ARGENMAP del
@@ -53,4 +53,6 @@ por línea salen de `palette.json`.
 - Base cartográfica: [ARGENMAP](https://www.ign.gob.ar), Instituto
   Geográfico Nacional (IGN), con datos de OpenStreetMap.
 - Imagen satelital: Esri World Imagery.
-- Recorridos y paradas: relevamiento propio 2023.
+- Recorridos: Dirección General de Transporte (DGT).
+- Paradas 2023: Dirección General de Modernización e Investigación
+  Territorial (DGMIT) / Dirección General de Transporte (DGT).

@@ -1,5 +1,5 @@
-VISUALIZADOR DE COLECTIVOS — COMODORO RIVADAVIA
-================================================
+TRANSPORTE PÚBLICO 2026 — COMODORO RIVADAVIA
+=============================================
 
 CÓMO USARLO
 -----------
@@ -38,6 +38,7 @@ css/estilos.css     estilos y temas
 js/app.js           lógica del visualizador (Leaflet)
 data/lineas.js      recorridos generados desde los KMZ
 data/paradas.js     paradas generadas desde el KML 2023
+img/logo.webp       logo DGMIT (generado desde logo.png de la raíz)
 
 ACTUALIZAR LOS DATOS
 --------------------
@@ -56,5 +57,7 @@ FUENTES
 - Base cartográfica: ARGENMAP, Instituto Geográfico Nacional (IGN),
   con datos de OpenStreetMap.
 - Imagen satelital: Esri World Imagery.
-- Recorridos: kmz_lineas/ (dibujados en Google Earth Pro).
-- Paradas: paradas-transporte-publico-2023.kml.
+- Recorridos: Dirección General de Transporte (DGT) — kmz_lineas/
+  (dibujados en Google Earth Pro).
+- Paradas 2023: Dirección General de Modernización e Investigación
+  Territorial (DGMIT) / DGT — paradas-transporte-publico-2023.kml.
