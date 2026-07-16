@@ -15,7 +15,7 @@ doble clic). Para probarlo localmente:
 y abrir http://localhost:8000
 
 También está publicado en GitHub Pages (se sirve esta misma carpeta docs/):
-    https://datospublicosmcr.github.io/<nombre-del-repo>/
+    https://datospublicosmcr.github.io/recorridos2026/
 
 FUNCIONES
 ---------

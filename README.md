@@ -4,7 +4,7 @@ Mapa interactivo con las 21 líneas de colectivo y las 979 paradas de
 transporte público de Comodoro Rivadavia, sobre cartografía ARGENMAP del
 Instituto Geográfico Nacional (IGN).
 
-**Ver el visualizador en vivo:** https://datospublicosmcr.github.io/bondis/
+**Ver el visualizador en vivo:** https://datospublicosmcr.github.io/recorridos2026/
 
 ## Qué tiene
 
